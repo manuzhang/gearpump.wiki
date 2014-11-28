@@ -13,7 +13,7 @@ e.g. ExponentialSleepStrategy
 
 * handle errors
 
-*~~ move from one thread to pull in from all partitions to a dedicated thread to pull from each partition~~
+* ~~ move from one thread to pull in from all partitions to a dedicated thread to pull from each partition~~
    (a thread to pull from a node)
 
 
