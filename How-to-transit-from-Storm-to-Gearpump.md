@@ -236,6 +236,7 @@ object WordCount extends App with ArgumentsParser{
 ### Command line client
 
 * start cluster daemons
+
   storm:
  
         storm nimbus
