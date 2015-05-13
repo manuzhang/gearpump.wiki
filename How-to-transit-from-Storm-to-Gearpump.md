@@ -250,14 +250,17 @@ object WordCount extends App with ArgumentsParser{
           
 
 * start an application
+  
   storm: `storm jar topology-jar-path class ...`
+
   gearpump: `gear app -namePrefix <application name prefix> -jar <application>.jar <mainClass <remain arguments>>`
+
 * kill an application
+  
   storm: `storm kill topology-name [-w wait-time-secs]`
+  
   gearpump: `gear kill -appid <application id>`
  
- 
-### Configuration
 
 ### Examples 
 
