@@ -1,3 +1,0 @@
-Time 
-
-We assume the message is coming from a replay-able source, like Kafka queue; otherwise the message will be stored at customizable source end "message store”. When the source task sends the message downstream, the timestamp and offset of the message is also check-pointed to offset-timestamp storage periodically. During recovery, the system will first retrieve the right timestamp and offset from the offset-timestamp storage, then it will replay the message store from that timestamp and offset. A Timestamp Filter will filter out old messages in case the message in message store is not strictly time-ordered. 
